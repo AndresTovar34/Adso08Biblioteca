@@ -24,7 +24,7 @@ class Editorial(Resource):
         if len(resultado)==0:
             return jsonify({"mensaje":"editorial no encontrado"})
         else:
-            return jsonify({"mensaje":"editorial encontrado","usuario":resultado[0]})
+            return jsonify({"mensaje":"editorial encontrado","editorial":resultado[0]})
     def put(self,id):
         nuevo=request.json
         resultado = mi_editorial.consultar(id)
